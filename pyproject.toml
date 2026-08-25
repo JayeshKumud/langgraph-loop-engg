@@ -1,0 +1,24 @@
+[project]
+name = "blog-generation-llama"
+version = "0.1.0"
+description = "Blog Generation AI powerd system"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "langchain==1.3.14",
+    "langchain-community==0.4.2",
+    "langchain-groq==1.1.3",
+    "langchain-huggingface",
+    "ctransformers",
+    "streamlit",
+    "python-dotenv",
+    "uvicorn",
+    "python-box",
+    "sentence-transformers",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
