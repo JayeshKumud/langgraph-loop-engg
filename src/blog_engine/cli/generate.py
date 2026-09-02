@@ -1,6 +1,6 @@
 """
 Command-line entry point: run the workflow and print a readable demo of
-the writer/reviewer/reviser loop, without needing the browser/FastAPI UI.
+the writer/reviewer/reviser loop, without needing the browser/GUI.
 """
 from blog_engine.graph.workflow import run_workflow
 
@@ -28,8 +28,13 @@ def run_demo(topic: str) -> None:
     print(f"Revisions used: {result['revision_count']}")
 
 
-if __name__ == "__main__":
+def main() -> None:
+    """Entry point registered as the `blog-engine` script in pyproject.toml."""
     topic = input("Enter a topic (example: What is an AI agent?): ").strip()
     if not topic:
         topic = "What is an AI agent?"
     run_demo(topic)
+
+
+if __name__ == "__main__":
+    main()

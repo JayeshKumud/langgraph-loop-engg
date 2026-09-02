@@ -7,6 +7,6 @@ from blog_engine.graph.state import State
 
 def route_after_review(state: State):
     """The loop controller."""
-    if state["decision"] == "PASS" or state["revision_count"] >= settings.MAX_REVISIONS:
+    if state["decision"] == "PASS" or state["revision_count"] >= settings.max_revisions:
         return "done"
     return "revise"

@@ -26,11 +26,16 @@ dependencies = [
     # ─────────────────────────────────────────────
     # Web / Application
     # ─────────────────────────────────────────────
-    "streamlit",
+    "fastapi",
+    "uvicorn[standard]",
+    "jinja2",
 ]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+blog_engine = ["static/*", "templates/*"]
 
 [build-system]
 requires = ["setuptools>=68"]
@@ -38,3 +43,4 @@ build-backend = "setuptools.build_meta"
 
 [project.scripts]
 blog-engine = "blog_engine.cli.generate:main"
+blog-engine-gui = "blog_engine.api.app:main"
