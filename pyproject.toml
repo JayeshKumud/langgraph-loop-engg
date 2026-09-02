@@ -10,23 +10,19 @@ dependencies = [
     # ─────────────────────────────────────────────
     "langchain",
     "langchain-community",
-
     # ─────────────────────────────────────────────
     # LangGraph
     # ─────────────────────────────────────────────
     "langgraph",
-
     # ─────────────────────────────────────────────
     # LLM Providers
     # ─────────────────────────────────────────────
     "langchain-groq",
-
     # ─────────────────────────────────────────────
     # Data Validation & Configuration
     # ─────────────────────────────────────────────
     "pydantic",
     "python-dotenv",
-
     # ─────────────────────────────────────────────
     # Web / Application
     # ─────────────────────────────────────────────
@@ -39,3 +35,6 @@ where = ["src"]
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
+
+[project.scripts]
+blog-engine = "blog_engine.cli.generate:main"
